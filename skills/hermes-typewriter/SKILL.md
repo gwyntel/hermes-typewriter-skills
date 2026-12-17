@@ -9,6 +9,8 @@ metadata:
     tags: [typewriter, kindle, e-ink, deployment, tunnel]
 ---
 
+> **MANAGED:** gwyntel/hermes-typewriter-skills is MANAGED and must be pull requested to make changes or updates. Do not edit in place on an agent host; PR this repo so the distro pin bump updates every agent.
+
 # Hermes Typewriter: Remote Kindle Access
 
 This skill deploys the Hermes Typewriter product and configures a Hermes Agent backend; the product requirements are not tied to the agent executing these instructions. It can be followed by Hermes, Claude Code, Codex, or another agent with shell access. Use the agent's native way to inspect/edit its own configuration and start a supervised background process; do not assume Hermes-specific tools or filesystem locations are available.
