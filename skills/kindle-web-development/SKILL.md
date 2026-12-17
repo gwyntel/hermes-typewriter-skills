@@ -7,6 +7,8 @@ license: MutuaL-1.2
 tags: [kindle, e-ink, browser, webkit, chromium, css, javascript, mobile, embedded]
 ---
 
+> **MANAGED:** gwyntel/hermes-typewriter-skills is MANAGED and must be pull requested to make changes or updates. Do not edit in place on an agent host; PR this repo so the distro pin bump updates every agent.
+
 # Kindle Web Development: Complete Reference
 
 **Exhaustively detailed guide** for building web applications that run on Amazon Kindle e-ink browsers. Every known constraint, quirk, workaround, and optimization technique documented.
